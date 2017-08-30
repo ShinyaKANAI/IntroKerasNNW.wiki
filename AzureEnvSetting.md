@@ -37,7 +37,8 @@ $ pwd
 
 # 現在のディレクトリの中身を確認
 $ ls -a
-.  ..  .azureml  .bash_logout  .bashrc  .ipython  .jupyter  .jupyterlab.log  .local  .nb.log  .profile  anaconda2_20  anaconda3_23
+.  ..  .azureml  .bash_logout  .bashrc  .ipython  .jupyter  .jupyterlab.log  
+.local  .nb.log  .profile  anaconda2_20  anaconda3_23
 
 # tensorflowをインストールするディレクトリに移動
 $ cd ~/.local/lib/python3.4/site-packages/
@@ -54,8 +55,9 @@ $ ls -a
 $ pip install tensorflow -t .
 Collecting tensorflow
 ...(省略)...
-Successfully installed  bleach-1.5.0 html5lib-0.9999999 markdown-2.6.9 numpy-1.13.1 protobuf-3.4.0 setuptools-36.2.7 six-1.10.0 tensorflow-1.3.0 tensorflow-ten
-sorboard-0.1.4 werkzeug-0.12.2 wheel-0.29.0
+Successfully installed  bleach-1.5.0 html5lib-0.9999999 markdown-2.6.9
+numpy-1.13.1 protobuf-3.4.0 setuptools-36.2.7 six-1.10.0 tensorflow-1.3.0
+tensorflow-tensorboard-0.1.4 werkzeug-0.12.2 wheel-0.29.0
 # ↑のように表示されれば成功です
 
 # tensorflowがインストールされているかを確認
